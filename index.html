@@ -283,7 +283,11 @@ a:focus-visible{outline:2px solid #9fe0ff;outline-offset:3px;border-radius:4px}
 .ver{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:44px;padding:0 18px;border-radius:999px;font-size:16px;font-weight:560;color:#fff;white-space:nowrap;background:rgba(6,14,26,.5)}
 .ver:hover{background:rgba(6,14,26,.75)}
 .ver svg{width:18px;height:18px;fill:#ffb020;flex:none}
-@media (min-width:1200px) and (min-height:560px) and (min-aspect-ratio:100/95){.hero .ver{left:50%;translate:-50% 0;top:calc(var(--u)*620);min-height:max(44px,calc(var(--u)*44));font-size:max(15px,calc(var(--u)*16.5))}}
+.extra{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px}
+.web{background:linear-gradient(135deg,#0f8f58 0%,#0a7f4a 40%,#00543a 100%)}
+.web:hover{background:linear-gradient(135deg,#12a466 0%,#0c9156 40%,#046a4b 100%)}
+.web svg{fill:none;stroke:#fff;stroke-width:1.5}
+@media (min-width:1200px) and (min-height:560px) and (min-aspect-ratio:100/95){.hero .extra{position:absolute;left:50%;translate:-50% 0;top:calc(var(--u)*620);flex-wrap:nowrap}.hero .ver{min-height:max(44px,calc(var(--u)*44));font-size:max(15px,calc(var(--u)*16.5))}}
 .demo{display:block;margin:20px auto 0;width:auto;height:auto;max-width:100%;max-height:max(340px,calc(100vh - 230px));max-height:max(340px,calc(100dvh - 230px));aspect-ratio:4/5;border-radius:20px;background:#04382b}
 .card .cred{margin-top:16px;font-size:14px;line-height:1.55;color:#a9b4c4}
 .cred a{text-decoration:underline;text-underline-offset:3px}
@@ -354,7 +358,7 @@ a:focus-visible{outline:2px solid #9fe0ff;outline-offset:3px;border-radius:4px}
   <h1 class="title"><span id="h1a">Tus fotos de visita, listas</span> <span id="h1b">en Word o PDF, sin internet.</span></h1>
   <p class="sub"><span id="sub1">Elige, nombra y acomoda tus fotos.</span> <span id="sub2">El informe se crea en tu equipo.</span></p>
   <a class="cta" href="#descargar"><span id="cta">Descargar para Android</span><svg class="arrow" viewBox="0 0 16 11" aria-hidden="true"><path d="M0 5.5 H14.6 M10.3 1.2 L14.9 5.5 L10.3 9.8"/></svg></a>
-  <a class="ver" href="#demo"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3.6 L16.4 10 L6 16.4 Z"/></svg>Ver la demo, 1 minuto</a>
+  <div class="extra"><a class="ver web" href="app/"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.6"/><path d="M2.4 10 H17.6 M10 2.4 C5.6 6.8 5.6 13.2 10 17.6 M10 2.4 C14.4 6.8 14.4 13.2 10 17.6"/></svg>Usar en línea</a><a class="ver" href="#demo"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3.6 L16.4 10 L6 16.4 Z"/></svg>Ver la demo, 1 minuto</a></div>
   <ul class="feats">
     <li><svg class="chev" viewBox="0 0 11 20" aria-hidden="true"><path d="M1.15 1.15 L9.6 10 L1.15 18.85"/></svg><span id="f1">Funciona sin internet</span></li>
     <li><svg class="chev" viewBox="0 0 11 20" aria-hidden="true"><path d="M1.15 1.15 L9.6 10 L1.15 18.85"/></svg><span id="f2">Word y PDF</span></li>
@@ -432,7 +436,7 @@ a:focus-visible{outline:2px solid #9fe0ff;outline-offset:3px;border-radius:4px}
       <div><h3>En tu equipo</h3><p>La app copia las fotos que eliges a su propio espacio. No las envía a ningún servidor.</p></div>
       <div><h3>Sin cuentas ni anuncios</h3><p>No hay registro, publicidad ni seguimiento de uso.</p></div>
       <div><h3>Tú decides qué sale</h3><p>Un documento solo sale de tu equipo cuando lo compartes o lo guardas en otro lugar.</p></div>
-      <div><h3>Sin copia automática</h3><p>Si desinstalas la app o pierdes el equipo, los borradores se pierden. Guarda los documentos importantes.</p></div>
+      <div><h3>Sin copia automática</h3><p>Si desinstalas la app, borras los datos del navegador o pierdes el equipo, los borradores se pierden. Guarda los documentos importantes.</p></div>
     </div>
     <p class="lead" style="margin-top:26px">Esta página web no usa cookies propias ni carga nada de otros sitios. Está alojada en GitHub Pages.</p>
   </div>
@@ -442,7 +446,7 @@ a:focus-visible{outline:2px solid #9fe0ff;outline-offset:3px;border-radius:4px}
   <div class="card narrow">
     <a class="close" href="#" aria-label="Cerrar"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M1 1 L13 13 M13 1 L1 13"/></svg></a>
     <h2 id="t-descargar">Descargar Fotos visita Nova</h2>
-    <p class="lead">Para teléfonos y tabletas Android. Todavía no hay versión para iPhone ni iPad.</p>
+    <p class="lead">Para teléfonos y tabletas Android. En iPhone, iPad o computadora puedes <a class="more" href="app/">usarla en línea</a>, sin instalar nada.</p>
     <a class="get" href="https://github.com/acallecoymbra-cpu/FotosNova/releases/latest/download/FotosVisitaNova.apk" download><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5 V12.5 M5.5 8.5 L10 13 L14.5 8.5 M3 17 H17"/></svg>Descargar APK (55 MB)</a>
     <dl class="facts">
       <div><dt>Versión</dt><dd>1.1.2</dd></div>
